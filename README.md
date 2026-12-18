@@ -2,6 +2,17 @@
 
 输入货位和交付台，机器人自动驶向货架，核对层位，用真空吸盘取下箱体并送到交付台。
 
+## 一个加盟商，三家无人仓
+
+我叫张浩哲，自己开过闪购仓。我想和连锁品牌一起，开一家老板不用去上班的店。
+
+- [下载 45 秒微信版 · 720p · 8.8 MB](https://github.com/sdadasdw/qingxi-demo/raw/refs/heads/main/qingxi-45s.mp4)
+- [下载 1 分 48 秒完整版 · 1080p · 51.1 MB](https://github.com/sdadasdw/qingxi-demo/raw/refs/heads/main/qingxi-108s.mp4)
+
+擎吸1号已完成拣货仿真。擎吸2号自主补货、自动封袋和全无人托管是下一步的产品设想。片中单台 1 万至 1.5 万元为一代核心硬件初估，整机和整仓部署费用另计。
+
+## 擎吸1号的两笔仿真订单
+
 [**下载高清演示 MP4**](https://github.com/sdadasdw/qingxi-demo/raw/refs/heads/main/qx1.mp4)　·　[**单独查看动图**](qx1.gif)　·　29 秒
 
 ![擎吸1号从 B01 底层和 F04 顶层取货，右侧同步显示行驶轨迹与关节角度](qx1.gif)
