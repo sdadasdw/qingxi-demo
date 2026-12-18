@@ -2,7 +2,11 @@
 
 输入货位和交付台，机器人自动驶向货架，核对层位，用真空吸盘取下箱体并送到交付台。
 
-**[下载 20 秒纯动作演示 · 1080p · 无旁白](https://github.com/sdadasdw/qingxi-demo/raw/refs/heads/main/qingxi-demo.mp4)**　底层和顶层各取一箱，送到交付台。画面按 Gazebo 仿真记录重建并加速。
+**[下载 29 秒高清拣货演示 · 1440p · 78.6 MB](https://github.com/sdadasdw/qingxi-demo/raw/refs/heads/main/qingxi-hq.mp4)**
+
+近看吸盘贴合箱面，再跟随小车把底层和顶层的两箱货分别送到交付台。全片无旁白。画面按 Gazebo 仿真轨迹重建并加速，仓内陈设、包装和声音为演示设计。
+
+[下载 20 秒版 · 1080p](https://github.com/sdadasdw/qingxi-demo/raw/refs/heads/main/qingxi-demo.mp4)
 
 ## 一个加盟商，三家无人仓
 
